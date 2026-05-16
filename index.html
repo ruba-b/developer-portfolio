@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Step 2 & 5: Meta tags for SEO and Accessibility -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Professional developer portfolio showcasing web development projects, technical skills, and contact information.">
+    <title>Developer Portfolio | Home</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <header role="banner">
+        <h1>My Professional Portfolio</h1>
+        <!-- Injected Hamburger Icon Button for JavaScript Toggle -->
+        <button class="menu-toggle" aria-label="Toggle Navigation">&#9776;</button>
+        <nav role="navigation" aria-label="Main Navigation">
+            <ul>
+                <li><a href="#about-me">About Me</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="about-me" aria-labelledby="about-heading">
+            <h2 id="about-heading">About Me</h2>
+            <p>I am an aspiring full-stack software developer passionate about building clean, accessible, and high-performance applications. With a foundation in logic and structured programming, I love turning complex problems into simple, user-friendly digital solutions.</p>
+        </section>
+
+        <section id="projects" aria-labelledby="projects-heading">
+            <h2 id="projects-heading">Featured Projects</h2>
+            
+            <!-- Injected Project Filter Buttons Group Area -->
+            <div class="filter-container">
+                <button class="filter-btn active" data-category="all">All Projects</button>
+                <button class="filter-btn" data-category="web">Web Apps</button>
+                <button class="filter-btn" data-category="system">Systems</button>
+            </div>
+
+            <!-- Project 1 with data-category tag for JavaScript sorting -->
+            <article class="project-card" data-category="web">
+                <h3>E-Commerce Web Application</h3>
+                <figure>
+                    <img src="https://placeholder.com" alt="Screenshot of the e-commerce dashboard showing sales metrics and inventory tracking graph" />
+                    <figcaption>Figure 1: Online retail store interface with shopping cart functionality.</figcaption>
+                </figure>
+                <p>A full-featured digital storefront built with optimized frontend layouts and a robust backend data architecture.</p>
+            </article>
+
+            <!-- Project 2 with data-category tag for JavaScript sorting -->
+            <article class="project-card" data-category="system">
+                <h3>Task Management System</h3>
+                <figure>
+                    <img src="https://placeholder.com" alt="Visual representation of a kanban board with columns for to-do, in-progress, and completed tasks" />
+                    <figcaption>Figure 2: Admin dashboard featuring user workflow tracking tools.</figcaption>
+                </figure>
+                <p>A productivity application designed to help teams organize, assign, and track daily operational milestones effectively.</p>
+            </article>
+        </section>
+
+        <section id="skills" aria-labelledby="skills-heading">
+            <h2 id="skills-heading">Technical Skills</h2>
+            <ul>
+                <li>HTML5 &amp; Semantic Web Architecture</li>
+                <li>CSS3 (Flexbox, Grid, &amp; Responsive Layouts)</li>
+                <li>JavaScript &amp; Asynchronous Logic Execution</li>
+                <li>C# Programming &amp; .NET Ecosystem Frameworks</li>
+                <li>Git &amp; GitHub Distributed Version Control</li>
+            </ul>
+        </section>
+
+        <section id="contact" aria-labelledby="contact-heading">
+            <h2 id="contact-heading">Contact Me</h2>
+            <form action="#" method="POST">
+                <div class="form-group">
+                    <label for="user-name">Full Name:</label>
+                    <input type="text" id="user-name" name="name" required autocomplete="name">
+                </div>
+                <div class="form-group">
+                    <label for="user-email">Email Address:</label>
+                    <input type="email" id="user-email" name="email" required autocomplete="email">
+                </div>
+                <div class="form-group">
+                    <label for="user-message">Message:</label>
+                    <textarea id="user-message" name="message" rows="5" required></textarea>
+                </div>
+                <button type="submit">Send Message</button>
+            </form>
+        </section>
+    </main>
+
+    <footer role="contentinfo">
+        <p>&copy; 2026 Developer Portfolio. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
